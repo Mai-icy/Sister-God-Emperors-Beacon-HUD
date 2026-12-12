@@ -48,6 +48,6 @@
 
 开发参考了 [deluxghost/darktide-skills](https://github.com/deluxghost/darktide-skills)，使用其 create-mod 模板及 modding、UI、source-search 指引。使用 2026-12-12 从本机安装中提取的 19 个相关 Lua 文件核对 Buff 和 HUD 接口。
 
-验证结果见配套 `validation.txt`。独立 LuaJIT 检查不能替代游戏中的实际画面、联机同步和 Mod 共存验证。
+作者 Mai-icy 已完成游戏内实测，于 2026 年 12 月 12 日确认。独立 LuaJIT 检查结果及实测记录见配套 `validation.txt`。
 
 由 Mai-icy 维护，使用 OpenAI Codex 辅助开发，代码由 AI 辅助生成。项目使用 [MIT 许可证](LICENSE)，原始模板的版权和许可声明保留在 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) 中。

@@ -10,4 +10,4 @@ PASS: 1.2.1 reproduces the original localization percent error and formats every
 PASS: 1.3.0 requires a Sister with an equipped Beacon talent regardless of legacy preview settings, including when stale Beacon buff data remains after removing the talent.
 PASS: 1.3.1 removes background and preview settings/rendering; saved legacy values do not affect the actual 7/25 count.
 Source: 19 selected Lua scripts extracted from the user's installed game on 2026-12-12; all selected scripts decompiled successfully.
-LIMIT: Native rendering, font appearance, official-server synchronization and coexistence with the user's full mod set have not been tested in a running game.
+MANUAL: In-game testing completed by the author, Mai-icy, as confirmed on 2026-12-12.

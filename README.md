@@ -45,7 +45,7 @@ Removed the background panel, its opacity setting and the full-stack preview fea
 
 LuaJIT syntax and isolated HUD/buff checks passed, including stack resets, class/talent changes, hub hiding, localization formatting and size/position changes. See [validation.txt](validation.txt).
 
-**In-game rendering, multiplayer synchronization and compatibility with a full mod setup have not yet been verified for this release.** If reporting a problem, include the mod version, game version, selected talent and relevant error text. Remove personal information from logs before sharing.
+**In-game testing has been completed by the author, Mai-icy**, as confirmed on December 12, 2026. If reporting a problem, include the mod version, game version, selected talent and relevant error text. Remove personal information from logs before sharing.
 
 ## Credits and license
 
