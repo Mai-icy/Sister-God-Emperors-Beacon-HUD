@@ -49,7 +49,7 @@ Removed the background panel, its opacity setting and the full-stack preview fea
 
 LuaJIT syntax and isolated HUD/buff checks passed, including stack resets, class/talent changes, hub hiding, localization formatting and size/position changes. See [validation.txt](validation.txt).
 
-The author reported earlier in-game testing, then identified a visibility bug in version 1.3.1. Version 1.3.2 fixes that reproduced bug and passes the updated regression checks; in-game confirmation of this fix is pending. If reporting a problem, include the mod version, game version, selected talent and relevant error text. Remove personal information from logs before sharing.
+Version 1.3.2 fixes the talent-detection bug reported by the author and passes the updated regression checks. The author's in-game screenshots confirm the Psykhanium display at 17 / 25 and 25 / 25 stacks, matching the native buff counter and showing gold highlighting at full stacks. If reporting a problem, include the mod version, game version, selected talent and relevant error text. Remove personal information from logs before sharing.
 
 ## Credits and license
 

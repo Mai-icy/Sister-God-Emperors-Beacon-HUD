@@ -50,6 +50,6 @@
 
 开发参考了 [deluxghost/darktide-skills](https://github.com/deluxghost/darktide-skills)，使用其 create-mod 模板及 modding、UI、source-search 指引。使用 2026-12-12 从本机安装中提取的 23 个相关 Lua 文件核对天赋、Buff 和 HUD 接口。
 
-作者先前已进行游戏内实测，随后发现 1.3.1 在点亮天赋后仍不显示。1.3.2 已修复并通过针对实际数据格式的回归检查，修复后的游戏内确认待完成。检查结果见配套 `validation.txt`。
+1.3.2 已修复天赋识别问题，并通过针对实际数据格式的回归检查。作者提供的训练场截图确认 17 / 25 和 25 / 25 正常显示，与原生增益栏层数一致，满层显示金色。检查结果见配套 `validation.txt`。
 
 由 Mai-icy 维护，使用 OpenAI Codex 辅助开发，代码由 AI 辅助生成。项目使用 [MIT 许可证](LICENSE)，原始模板的版权和许可声明保留在 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) 中。
