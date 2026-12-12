@@ -38,6 +38,8 @@
 
 ## 开发与验证
 
+1.3.2 修复已点神皇的信标却不显示的问题：游戏实际将天赋存为含 `tier` 的表，旧版仅接受数字或布尔值，导致误判。已用游戏原生天赋解析函数和实际天赋节点复现旧版问题并验证修复。
+
 1.3.1 移除背景及背景不透明度设置，并移除效果预览功能。始终显示实际层数；旧配置中的背景和预览值不再读取，其余设置保留。
 
 1.3.0 按用户要求改名为“修女·神皇信标 HUD”，专门追踪神皇的信标，并在正常显示和预览中检查职业及当前天赋。内部 ID 保持不变。
@@ -46,8 +48,8 @@
 
 1.2.0 将用户当前配置设为新默认值：整体位置 `0 / 81`、字号 28、整体大小 100%、整体不透明度 100%、背景不透明度 0%；自动识别、零层显示、分段条和满层呼吸开启，预览关闭。已有保存设置保持原值。
 
-开发参考了 [deluxghost/darktide-skills](https://github.com/deluxghost/darktide-skills)，使用其 create-mod 模板及 modding、UI、source-search 指引。使用 2026-12-12 从本机安装中提取的 19 个相关 Lua 文件核对 Buff 和 HUD 接口。
+开发参考了 [deluxghost/darktide-skills](https://github.com/deluxghost/darktide-skills)，使用其 create-mod 模板及 modding、UI、source-search 指引。使用 2026-12-12 从本机安装中提取的 23 个相关 Lua 文件核对天赋、Buff 和 HUD 接口。
 
-作者 Mai-icy 已完成游戏内实测，于 2026 年 12 月 12 日确认。独立 LuaJIT 检查结果及实测记录见配套 `validation.txt`。
+作者先前已进行游戏内实测，随后发现 1.3.1 在点亮天赋后仍不显示。1.3.2 已修复并通过针对实际数据格式的回归检查，修复后的游戏内确认待完成。检查结果见配套 `validation.txt`。
 
 由 Mai-icy 维护，使用 OpenAI Codex 辅助开发，代码由 AI 辅助生成。项目使用 [MIT 许可证](LICENSE)，原始模板的版权和许可声明保留在 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) 中。

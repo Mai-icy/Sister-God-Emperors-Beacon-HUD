@@ -9,5 +9,6 @@ PASS: 1.2.0 uses the requested defaults and independent number/bar offsets witho
 PASS: 1.2.1 reproduces the original localization percent error and formats every English/Chinese label and tooltip without errors or doubled-percent display.
 PASS: 1.3.0 requires a Sister with an equipped Beacon talent regardless of legacy preview settings, including when stale Beacon buff data remains after removing the talent.
 PASS: 1.3.1 removes background and preview settings/rendering; saved legacy values do not affect the actual 7/25 count.
-Source: 19 selected Lua scripts extracted from the user's installed game on 2026-12-12; all selected scripts decompiled successfully.
-MANUAL: In-game testing completed by the author, Mai-icy, as confirmed on 2026-12-12.
+PASS: 1.3.2 uses the game's actual talent parser and Beacon tree node to reproduce the old rejection and verify tier-table eligibility, zero/full/reset, training_grounds visibility and unequipping with stale buff data.
+Source: 23 selected Lua scripts extracted from the user's installed game on 2026-12-12; all selected scripts decompiled successfully.
+MANUAL: Earlier in-game testing was reported by the author. The author subsequently reported 1.3.1 hidden in the Psykhanium despite an equipped Beacon talent. Version 1.3.2 fixes the reproduced eligibility bug; in-game confirmation of this fix is pending.

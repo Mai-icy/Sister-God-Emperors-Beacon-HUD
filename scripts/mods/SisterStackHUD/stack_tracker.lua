@@ -8,6 +8,11 @@ function Tracker.is_eligible(profile)
         return false
     end
     local rank = profile.talents and profile.talents[TALENT]
+    -- Native TalentLayoutParser stores { tier = n, node_name = ... },
+    -- rather than a bare number. A missing/zero tier is not equipped.
+    if type(rank) == "table" then
+        rank = rank.tier
+    end
     return rank == true or (type(rank) == "number" and rank > 0)
 end
 

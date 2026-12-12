@@ -20,7 +20,7 @@ This mod reads the local player's buff data. It does not change talents, stacks 
 
 Requires **Darktide Mod Loader** and **Darktide Mod Framework** to be installed and working.
 
-1. Download `Sister-God-Emperors-Beacon-HUD-1.3.1.zip` from [Releases](https://github.com/Mai-icy/Sister-God-Emperors-Beacon-HUD/releases).
+1. Download `Sister-God-Emperors-Beacon-HUD-1.3.2.zip` from [Releases](https://github.com/Mai-icy/Sister-God-Emperors-Beacon-HUD/releases).
 2. Extract the `SisterStackHUD` folder into your game's `mods` directory.
 3. Add `SisterStackHUD` on its own line in `mods/mod_load_order.txt`, after `dmf`.
 4. Restart the game and open **Mod Options > Sister - God Emperor's Beacon HUD**.
@@ -37,7 +37,11 @@ Number and bar offsets can be adjusted independently. These offsets are added to
 
 Zero-stack display, the segment bar and the full-stack pulse can each be toggled. To adjust the display, enter a mission or the Psykhanium with the talent equipped; it stays hidden in the hub.
 
-## Version 1.3.1
+## Version 1.3.2
+
+Fixed the HUD staying hidden with God Emperor's Beacon equipped. The game stores selected talents as tables containing a `tier` field; the previous eligibility check only accepted numbers or booleans. Regression checks now use the game's actual talent parser and Beacon tree node.
+
+### Version 1.3.1
 
 Removed the background panel, its opacity setting and the full-stack preview feature. Legacy background and preview settings are ignored; the counter always shows actual stacks.
 
@@ -45,7 +49,7 @@ Removed the background panel, its opacity setting and the full-stack preview fea
 
 LuaJIT syntax and isolated HUD/buff checks passed, including stack resets, class/talent changes, hub hiding, localization formatting and size/position changes. See [validation.txt](validation.txt).
 
-**In-game testing has been completed by the author, Mai-icy**, as confirmed on December 12, 2026. If reporting a problem, include the mod version, game version, selected talent and relevant error text. Remove personal information from logs before sharing.
+The author reported earlier in-game testing, then identified a visibility bug in version 1.3.1. Version 1.3.2 fixes that reproduced bug and passes the updated regression checks; in-game confirmation of this fix is pending. If reporting a problem, include the mod version, game version, selected talent and relevant error text. Remove personal information from logs before sharing.
 
 ## Credits and license
 
