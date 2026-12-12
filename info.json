@@ -1,0 +1,12 @@
+{
+  "name": "Sister — God Emperor's Beacon HUD",
+  "description": "A central Radiance stack counter for the Sister Novitiate's God Emperor's Beacon keystone.",
+  "version": "1.3.1",
+  "author": "Mai-icy",
+  "localization": {
+    "zh-cn": {
+      "name": "修女·神皇信标 HUD",
+      "description": "醒目显示神皇的信标层数，仅装备此天赋的修女显示，大厅隐藏。"
+    }
+  }
+}
